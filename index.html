@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="ta">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ishwariya Yoga Center</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+
+<body>
+
+  <!-- LOADER -->
+  <div id="global-loader">
+    <div class="loader-spinner"></div>
+    <p id="loader-text">Loading...</p>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast"></div>
+
+  <!-- ═══ MAIN SITE ═══ -->
+  <div id="main-site">
+
+    <nav>
+      <div class="nav-logo">🧘 Innercompass Yoga</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#online">Online</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div style="display:flex; align-items:center; gap:15px;" class="nav-actions">
+        <button class="nav-login-btn" onclick="window.location.href='admin.html'"
+          style="background:rgba(0,0,0,0.05); border:1px solid rgba(0,0,0,0.1); color:#000; padding:10px 20px; border-radius:50px; font-weight:600; cursor:pointer;">🛠️ Admin Login</button>
+        <button class="nav-cta" onclick="window.open('https://docs.google.com/forms/d/e/1FAIpQLSeNUzuxshy9Dbsj1Rns8PEKHVI_xFJ39_QOyJFCtcPygb-fGw/viewform?usp=publish-editor', '_blank')"
+          style="background:var(--gold); color:black; border:none; padding:10px 20px; border-radius:50px; font-weight:600; cursor:pointer;">Book Free Session</button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero zen-bg-section" id="home">
+      <!-- Direct background image to guarantee visibility -->
+      <img src="https://res.cloudinary.com/drkgkgiat/image/upload/v1774603150/ChatGPT_Image_Mar_27_2026_02_48_46_PM_grjxno.png" alt="Yoga Background" class="hero-img-absolute">
+      
+      <div class="hero-overlay"
+       style="background: linear-gradient(to bottom, rgba(255,255,255,0.1), rgba(255,255,255,0.3))"></div>
+      
+      <!-- Floating Assets -->
+      <div class="floating-element leaf" style="top:15%; left:10%"></div>
+      <div class="floating-element leaf" style="top:60%; left:85%"></div>
+      <div class="floating-element leaf" style="top:30%; left:75%"></div>
+
+      <div class="hero-content" data-aos="zoom-out" data-aos-duration="1500">
+        <h1 data-aos="fade-down" data-aos-delay="200">Unlock Your Inner<br><em>Guide & Embrance True Balance</em></h1>
+        <p class="hero-sub" data-aos="fade-left" data-aos-delay="400" style="color:var(--text-light)">Inner Peace Starts Here — Find Balance, Clarity & Wellness</p>
+        <div class="hero-btns" data-aos="fade-right" data-aos-delay="600">
+          <button class="btn-primary" onclick="document.getElementById('online').scrollIntoView({behavior:'smooth'})" style="padding:14px 40px">🎯 Join Online Class</button>
+          <button class="btn-outline" onclick="window.open('https://docs.google.com/forms/d/e/1FAIpQLSeNUzuxshy9Dbsj1Rns8PEKHVI_xFJ39_QOyJFCtcPygb-fGw/viewform?usp=publish-editor', '_blank')" style="padding:14px 40px">🎁 Book Free Session</button>
+        </div>
+        <div class="hero-stats" data-aos="fade-up" data-aos-delay="800">
+          <div class="stat" data-aos="fade-down-right" data-aos-delay="900">
+            <div class="stat-num">150+</div>
+            <div class="stat-label">Happy Students</div>
+          </div>
+          <div class="stat" data-aos="fade-up-left" data-aos-delay="1000">
+            <div class="stat-num">1+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat" data-aos="fade-down-left" data-aos-delay="1100">
+            <div class="stat-num">7+</div>
+            <div class="stat-label">Yoga Programs</div>
+          </div>
+          <div class="stat" data-aos="fade-up-right" data-aos-delay="600">
+            <div class="stat-num">4.9★</div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about zen-bg-section" id="about">
+      <div class="about-grid">
+        <div>
+          <span class="section-tag" data-aos="fade-right">About Us</span>
+          <h2 class="section-title" data-aos="fade-left" data-aos-delay="100">Guiding You Towards<br><em>Inner Balance</em></h2>
+          <p class="section-desc" data-aos="fade-right" data-aos-delay="200">At Ishwariya Yoga Center, we guide individuals towards inner balance through
+            traditional and modern yoga practices. Founded with a mission to make yoga accessible to everyone, we blend
+            ancient wisdom with contemporary methods.</p>
+          <p class="section-desc" style="margin-top:14px" data-aos="fade-left" data-aos-delay="300">Whether you are a beginner seeking calm or an advanced
+            practitioner deepening your journey, our center provides a nurturing space for transformation.</p>
+          <div class="mission-vision">
+            <div class="mv-card" data-aos="fade-right" data-aos-delay="400">
+              <h4>🎯 Our Mission</h4>
+              <p>To empower every individual with the gift of yoga — cultivating health, peace, and purpose in everyday
+                life.</p>
+            </div>
+            <div class="mv-card" data-aos="fade-left" data-aos-delay="500">
+              <h4>🌟 Our Vision</h4>
+              <p>To be Tamil Nadu's most trusted yoga center, reaching thousands of lives online and offline.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual" data-aos="zoom-in-up" data-aos-duration="1200">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80"
+            alt="Yoga Session" class="about-floating-img">
+          <div class="about-badge-float badge-float-anim" data-aos="fade-up" data-aos-delay="800">
+            <div class="num stat-num" data-target="1+">0+</div>
+            <div class="lbl">Years of<br>Excellence</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section class="courses" id="courses">
+      <div class="center-text">
+        <span class="section-tag" data-aos="fade-right">What We Offer</span>
+        <h2 class="section-title" data-aos="fade-left" data-aos-delay="100">Our <em>Programs</em></h2>
+        <p class="section-desc" data-aos="zoom-in-up" data-aos-delay="200">Carefully designed courses for every stage of your yoga journey.</p>
+      </div>
+
+      <!-- Tab Navigation -->
+      <div class="program-tabs" data-aos="fade-up">
+        <button class="tab-btn active" id="btn-online" onclick="switchProgramTab('online')">🌐 Live Online Classes</button>
+        <button class="tab-btn" id="btn-offline" onclick="switchProgramTab('offline')">📍 Studio Offline Classes</button>
+      </div>
+
+      <!-- Online Programs -->
+      <div id="online-programs" class="program-tab-content active">
+        <div class="courses-grid">
+          <!-- Beginner Yoga -->
+          <div class="course-card" data-aos="fade-right">
+            <div class="course-icon"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=400&q=80" alt="Beginner Yoga"></div>
+            <div class="course-body">
+              <h3>Beginner Yoga</h3>
+              <p>Foundational poses and breathing basics. Ideal for a fresh start.</p>
+              <div class="course-meta"><span>📅 20 Sessions / Month</span><span>🟢 Beginner</span><span>🌐 Online</span></div>
+              <div class="course-footer">
+                <div class="course-price">₹999 <span>/month</span></div>
+                <button class="btn-enroll" onclick="openModal('Beginner Yoga','₹999', 'online')">Enroll Now</button>
+              </div>
+            </div>
+          </div>
+          <!-- Advance Yoga -->
+          <div class="course-card" data-aos="fade-left" data-aos-delay="100">
+            <div class="course-icon"><img src="https://images.unsplash.com/photo-1593164842264-854604db2260?auto=format&fit=crop&w=400&q=80" alt="Advance Yoga"></div>
+            <div class="course-body">
+              <h3>Advance Yoga</h3>
+              <p>Deepen your practice with complex asanas and advanced techniques.</p>
+              <div class="course-meta"><span>📅 20 Sessions / Month</span><span>🔴 Advanced</span><span>🌐 Online</span></div>
+              <div class="course-footer">
+                <div class="course-price">₹1,999 <span>/month</span></div>
+                <button class="btn-enroll" onclick="openModal('Advance Yoga','₹1,999', 'online')">Enroll Now</button>
+              </div>
+            </div>
+          </div>
+          <!-- Meditation -->
+          <div class="course-card" data-aos="fade-right" data-aos-delay="200">
+            <div class="course-icon"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=400&q=80" alt="Meditation"></div>
+            <div class="course-body">
+              <h3>Meditation</h3>
+              <p>Guided mindfulness and focus sessions for inner peace.</p>
+              <div class="course-meta"><span>📅 Monday to Friday</span><span>🟢 All Levels</span><span>🌐 Online</span></div>
+              <div class="course-footer">
+                <div class="course-price">₹1,199 <span>/month</span></div>
+                <button class="btn-enroll" onclick="openModal('Meditation Program','₹1,199', 'online')">Enroll Now</button>
+              </div>
+            </div>
+          </div>
+          <!-- Womens Only -->
+          <div class="course-card" data-aos="fade-left" data-aos-delay="300">
+            <div class="course-icon"><img src="womens_yoga.png" alt="Womens Only"></div>
+            <div class="course-body">
+              <h3>Womens Only Yoga</h3>
+              <p>A safe space for women to practice and grow together in harmony.</p>
+              <div class="course-meta"><span>📅 20 Sessions / Month</span><span>🟢 Open</span><span>🌐 Online</span></div>
+              <div class="course-footer">
+                <div class="course-price">₹1,499 <span>/month</span></div>
+                <button class="btn-enroll" onclick="openModal('Womens Only Yoga','₹1,499', 'online')">Enroll Now</button>
+              </div>
+            </div>
+          </div>
+          <!-- Personal Session -->
+          <div class="course-card" data-aos="fade-right" data-aos-delay="400">
+            <div class="course-icon"><img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=400&q=80" alt="Personal Session"></div>
+            <div class="course-body">
+              <h3>Personal Session</h3>
+              <p>1-on-1 personalized guidance tailored to your specific physical goals.</p>
+              <div class="course-meta"><span>📅 20 Sessions / Month</span><span>⭐ Custom</span><span>🌐 Online</span></div>
+              <div class="course-footer">
+                <div class="course-price">₹3,999 <span>/month</span></div>
+                <button class="btn-enroll" onclick="openModal('Personal Session','₹3,999', 'online')">Enroll Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offline Programs -->
+      <div id="offline-programs" class="program-tab-content">
+        <div class="courses-grid">
+          <!-- Kids Yoga -->
+          <div class="course-card" data-aos="fade-right">
+            <div class="course-icon"><img src="kids_yoga.png" alt="Kids Yoga"></div>
+            <div class="course-body">
+              <h3>Kids Yoga</h3>
+              <p>Fun and engaging yoga to improve focus and flexibility in children.</p>
+              <div class="course-meta"><span>📅 20 Sessions / Month</span><span>👶 Kids</span><span>🏢 Offline</span></div>
+              <div class="course-footer">
+                <div class="course-price">₹1,299 <span>/month</span></div>
+                <button class="btn-enroll" onclick="openModal('Kids Yoga','₹1,299', 'offline')">Enroll Now</button>
+              </div>
+            </div>
+          </div>
+          <!-- Prenatal Yoga -->
+          <div class="course-card" data-aos="fade-left" data-aos-delay="100">
+            <div class="course-icon"><img src="prenatal_yoga.png" alt="Prenatal Yoga"></div>
+            <div class="course-body">
+              <h3>Prenatal Yoga</h3>
+              <p>Supportive yoga for expecting mothers to stay healthy and active.</p>
+              <div class="course-meta"><span>📅 Weekly 3 Days</span><span>🤰 Special</span><span>🏢 Offline</span></div>
+              <div class="course-footer">
+                <div class="course-price">₹1,799 <span>/month</span></div>
+                <button class="btn-enroll" onclick="openModal('Prenatal Yoga','₹1,799', 'offline')">Enroll Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ONLINE -->
+    <section class="online zen-bg-section" id="online" style="background-image: url('https://images.unsplash.com/photo-1599447222180-d1635094dc0e?auto=format&fit=crop&w=1920&q=80')">
+      <div class="hero-overlay" style="background: rgba(255,253,245,0.85)"></div>
+      <div class="online-grid">
+        <div data-aos="fade-right" class="online-text-content">
+          <span class="section-tag">Online Training</span>
+          <h2 class="section-title">Live Classes<br><em>From Home</em></h2>
+          <p class="section-desc">Join our live sessions from the comfort of your home via Google Meet. Train with expert guidance in real-time.</p>
+          <div class="online-features">
+            <div class="online-feat" data-aos="fade-up">
+              <div class="feat-icon">📹</div>
+              <div class="feat-text">
+                <h4>Live via Google Meet</h4>
+                <p>Real-time interactive classes with instructor</p>
+              </div>
+            </div>
+            
+            <div class="batches-card">
+              <h3 data-aos="fade-right">📅 Batch Timings</h3>
+              <div class="batch-list">
+                <div class="batch-item" data-aos="fade-right" data-aos-delay="50">
+                  <span class="batch-time">🌅 6:00 AM – 7:00 AM</span>
+                  <div><span class="batch-lang" style="background:var(--sandal-dark);color:#000">Morning Batch</span></div>
+                </div>
+                <div class="batch-item" data-aos="fade-left" data-aos-delay="100">
+                  <span class="batch-time">🌞 7:00 AM – 8:00 AM</span>
+                  <div><span class="batch-lang" style="background:var(--sandal-dark);color:#000">Morning Batch</span></div>
+                </div>
+                <div class="batch-item" data-aos="fade-right" data-aos-delay="150">
+                  <span class="batch-time">🌆 6:00 PM – 7:00 PM</span>
+                  <div><span class="batch-lang" style="background:var(--sandal-dark);color:#000">Evening Batch</span></div>
+                </div>
+                <div class="batch-item" data-aos="fade-left" data-aos-delay="200">
+                  <span class="batch-time">🌙 7:00 PM – 8:00 PM</span>
+                  <div><span class="batch-lang" style="background:var(--sandal-dark);color:#000">Evening Batch</span></div>
+                </div>
+              </div>
+              <button class="btn-primary" style="width:100%;margin-top:24px" data-aos="fade-up" data-aos-delay="400" onclick="openModal('Online Class','₹999')">Reserve Your Spot →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="online-image-wrap" data-aos="zoom-in-up" data-aos-duration="1200">
+          <img src="https://images.unsplash.com/photo-1603988363607-e1e4a66962c6?auto=format&fit=crop&w=800&q=80" alt="Online Yoga Learning" class="online-img">
+          
+          <div class="floating-badge badge-1">
+             <div class="icon">💻</div>
+             <div class="text">100% Online</div>
+          </div>
+          <div class="floating-badge badge-2">
+             <div class="icon">⭐</div>
+             <div class="text">Expert Trainers</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="benefits zen-bg-section" id="benefits" style="background-image: url('https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=1920&q=80')">
+      <div class="hero-overlay" style="background:var(--gold)"></div>
+      
+      <!-- Floating Assets -->
+      <div class="floating-element leaf" style="top:20%; right:5%"></div>
+      <div class="floating-element leaf" style="bottom:10%; left:5%"></div>
+
+      <div class="center-text" data-aos="zoom-in">
+        <span class="section-tag" data-aos="fade-right">Why Yoga</span>
+        <h2 class="section-title" data-aos="fade-left">Transform Your <em>Life</em></h2>
+        <p class="section-desc" data-aos="fade-up">Discover the incredible benefits that regular yoga practice brings to your wellbeing.
+        </p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card" data-aos="fade-down-right" data-aos-delay="100">
+          <div class="benefit-icon">🧘</div>
+          <h4>Stress Reduction</h4>
+          <p>Lower cortisol levels and activate your body's natural relaxation response for lasting calm.</p>
+        </div>
+        <div class="benefit-card" data-aos="fade-up-right" data-aos-delay="200">
+          <div class="benefit-icon">😴</div>
+          <h4>Better Sleep</h4>
+          <p>Gentle evening practices regulate your sleep cycle for deeper, more restorative rest.</p>
+        </div>
+        <div class="benefit-card" data-aos="fade-down-left" data-aos-delay="300">
+          <div class="benefit-icon">⚖️</div>
+          <h4>Weight Management</h4>
+          <p>Mindful movement and metabolism-boosting sequences support healthy, sustainable weight loss.</p>
+        </div>
+        <div class="benefit-card" data-aos="fade-up-left" data-aos-delay="400">
+          <div class="benefit-icon">🧠</div>
+          <h4>Mental Clarity</h4>
+          <p>Meditation and breathwork sharpen focus, improve memory, and boost cognitive function.</p>
+        </div>
+        <div class="benefit-card" data-aos="fade-down-right" data-aos-delay="500">
+          <div class="benefit-icon">💪</div>
+          <h4>Strength & Flexibility</h4>
+          <p>Build functional strength and increase range of motion for a more capable body.</p>
+        </div>
+        <div class="benefit-card" data-aos="fade-up-right" data-aos-delay="600">
+          <div class="benefit-icon">❤️</div>
+          <h4>Heart Health</h4>
+          <p>Regular practice lowers blood pressure and improves cardiovascular health naturally.</p>
+        </div>
+        <div class="benefit-card" data-aos="fade-down-left" data-aos-delay="700">
+          <div class="benefit-icon">☮️</div>
+          <h4>Inner Peace</h4>
+          <p>Develop a deeper connection with yourself and cultivate lasting emotional balance.</p>
+        </div>
+        <div class="benefit-card" data-aos="fade-up-left" data-aos-delay="800">
+          <div class="benefit-icon">✨</div>
+          <h4>Glowing Skin</h4>
+          <p>Improved circulation and toxin elimination through yoga give you radiant, healthy skin.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing" style="background: var(--sandal-light)">
+      <div class="center-text">
+        <span class="section-tag" data-aos="fade-right">Simple Pricing</span>
+        <h2 class="section-title" data-aos="fade-left">Choose Your <em>Plan</em></h2>
+        <p class="section-desc" data-aos="fade-up">Transparent pricing with no hidden fees. Invest in your wellness today.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card" data-aos="fade-right" data-aos-delay="100">
+          <div class="price-plan">Monthly</div>
+          <div class="price-amount">₹999</div>
+          <div class="price-period">per month</div>
+          <ul class="price-features">
+            <li><span class="check">✓</span> Access to 1 Course</li>
+            <li><span class="check">✓</span> Live Classes (20/month)</li>
+            <li><span class="check">✓</span> Recorded Videos</li>
+            <li><span class="check">✓</span> Student Dashboard</li>
+            <li><span class="check">✓</span> Tamil & English</li>
+            <li style="opacity:0.4"><span>✗</span> Personal Coaching</li>
+          </ul>
+          <button class="btn-plan" onclick="openModal('Monthly Plan','₹999')">Get Started</button>
+        </div>
+        <div class="price-card popular" data-aos="zoom-in-up" data-aos-delay="200" data-aos-duration="1000">
+          <div class="popular-tag badge-float-anim">⭐ Most Popular</div>
+          <div class="price-plan">3 Months</div>
+          <div class="price-amount">₹2,499</div>
+          <div class="price-period">save ₹498 vs monthly</div>
+          <ul class="price-features">
+            <li><span class="check">✓</span> Access to All Courses</li>
+            <li><span class="check">✓</span> Unlimited Live Classes</li>
+            <li><span class="check">✓</span> All Recorded Videos</li>
+            <li><span class="check">✓</span> Student Dashboard</li>
+            <li><span class="check">✓</span> Tamil & English</li>
+            <li><span class="check">✓</span> WhatsApp Support</li>
+          </ul>
+          <button class="btn-plan" onclick="openModal('3-Month Plan','₹2,499')">Choose Plan</button>
+        </div>
+        <div class="price-card" data-aos="fade-left" data-aos-delay="300">
+          <div class="price-plan">Personal Training</div>
+          <div class="price-amount">₹3,999</div>
+          <div class="price-period">per month</div>
+          <ul class="price-features">
+            <li><span class="check">✓</span> 1-on-1 Live Sessions</li>
+            <li><span class="check">✓</span> Custom Yoga Plan</li>
+            <li><span class="check">✓</span> Diet Guidance</li>
+            <li><span class="check">✓</span> Priority Support</li>
+            <li><span class="check">✓</span> Progress Tracking</li>
+            <li><span class="check">✓</span> Certification</li>
+          </ul>
+          <button class="btn-plan" onclick="openModal('Personal Training','₹3,999')">Book Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials zen-bg-section" id="testimonials" style="background-image: url('https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?auto=format&fit=crop&w=1920&q=80')">
+      <div class="hero-overlay" style="background: var(--sandal-mid)"></div>
+      <div class="center-text">
+        <span class="section-tag" style="color:var(--gold)" data-aos="fade-right">Student Stories</span>
+        <h2 class="section-title" style="color:var(--gold)" data-aos="fade-left">What Our <em>Students Say</em></h2>
+      </div>
+      <div class="marquee-wrapper" data-aos="zoom-in-up">
+        <div class="marquee-track">
+          <!-- Set 1 -->
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"I joined Ishwariya Yoga 6 months ago and lost 12 kgs! The instructor is so patient and
+              encouraging. The online classes fit perfectly into my busy schedule."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">👩</div>
+              <div>
+                <div class="testi-name">Priya Suresh</div>
+                <div class="testi-loc">Chennai, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"The meditation program completely changed my life. My anxiety reduced dramatically and
+              I sleep so much better. Highly recommend to anyone struggling with stress."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">👨</div>
+              <div>
+                <div class="testi-name">Karthik Rajan</div>
+                <div class="testi-loc">Coimbatore, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"Prenatal yoga with Meena teacher was a blessing during my pregnancy. She made every
+              session comfortable and safe. My delivery was smooth and I am so grateful!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">👩</div>
+              <div>
+                <div class="testi-name">Deepa Murugan</div>
+                <div class="testi-loc">Madurai, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"The intermediate sessions pushed my boundaries in the best way possible. I feel stronger, more vibrant, and extremely focused at work now."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">👨🏽‍🦱</div>
+              <div>
+                <div class="testi-name">Arun Kumar</div>
+                <div class="testi-loc">Bangalore, Karnataka</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"Absolutely love the Kids Yoga plan for my daughter! It improves her concentration and gives her an amazing healthy activity after school."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">👩🏻</div>
+              <div>
+                <div class="testi-name">Swathi R</div>
+                <div class="testi-loc">Trichy, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"Personal Training with Ishwariya Yoga has been a game changer. The tailored diet and 1-on-1 focus helped me reverse my back pain completely."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">🧔🏻‍♂️</div>
+              <div>
+                <div class="testi-name">Manoj V</div>
+                <div class="testi-loc">Dubai, UAE</div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Set 2 (Duplicate for Seamless Scroll) -->
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"I joined Ishwariya Yoga 6 months ago and lost 12 kgs! The instructor is so patient and
+              encouraging. The online classes fit perfectly into my busy schedule."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">👩</div>
+              <div>
+                <div class="testi-name">Priya Suresh</div>
+                <div class="testi-loc">Chennai, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"The meditation program completely changed my life. My anxiety reduced dramatically and
+              I sleep so much better. Highly recommend to anyone struggling with stress."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">👨</div>
+              <div>
+                <div class="testi-name">Karthik Rajan</div>
+                <div class="testi-loc">Coimbatore, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"Prenatal yoga with Meena teacher was a blessing during my pregnancy. She made every
+              session comfortable and safe. My delivery was smooth and I am so grateful!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">👩</div>
+              <div>
+                <div class="testi-name">Deepa Murugan</div>
+                <div class="testi-loc">Madurai, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"The intermediate sessions pushed my boundaries in the best way possible. I feel stronger, more vibrant, and extremely focused at work now."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">👨🏽‍🦱</div>
+              <div>
+                <div class="testi-name">Arun Kumar</div>
+                <div class="testi-loc">Bangalore, Karnataka</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"Absolutely love the Kids Yoga plan for my daughter! It improves her concentration and gives her an amazing healthy activity after school."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">👩🏻</div>
+              <div>
+                <div class="testi-name">Swathi R</div>
+                <div class="testi-loc">Trichy, Tamil Nadu</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <p class="testi-text">"Personal Training with Ishwariya Yoga has been a game changer. The tailored diet and 1-on-1 focus helped me reverse my back pain completely."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">🧔🏻‍♂️</div>
+              <div>
+                <div class="testi-name">Manoj V</div>
+                <div class="testi-loc">Dubai, UAE</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" style="background: var(--sandal-light)">
+      <div class="center-text">
+        <span class="section-tag" data-aos="fade-right">Get In Touch</span>
+        <h2 class="section-title" data-aos="fade-left">Start Your <em>Journey</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+          <h3>We'd Love to Hear From You 🙏</h3>
+          <div class="contact-item">
+            <div class="c-icon">📞</div>
+            <div class="c-detail">
+              <h4>Phone</h4>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon">📧</div>
+            <div class="c-detail">
+              <h4>Email</h4>
+              <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6f060109002f061c07180e1d06160e1600080e410c0002">[email&#160;protected]</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon">📍</div>
+            <div class="c-detail">
+              <h4>Location</h4>
+              <p>Madurai, Tamil Nadu, India<br><em style="font-size:0.78rem;color:var(--text-light)">Online classes
+                  available worldwide</em></p>
+            </div>
+          </div>
+          <button class="whatsapp-btn badge-float-anim"
+            onclick="window.open('https://wa.me/919876543210?text=Hi! I am interested in joining Ishwariya Yoga Center.','_blank')">💬
+            Chat on WhatsApp</button>
+        </div>
+        <form class="contact-form" onsubmit="handleFormSubmit(event)" data-aos="fade-left" data-aos-delay="200">
+          <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your name" required></div>
+          <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+91 00000 00000" required>
+          </div>
+          <div class="form-group"><label>Interested Program</label>
+            <select>
+              <option>Beginner Yoga</option>
+              <option>Weight Loss Yoga</option>
+              <option>Meditation Program</option>
+              <option>Stress Relief Yoga</option>
+              <option>Prenatal Yoga</option>
+              <option>Personal Training</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message (Optional)</label><textarea
+              placeholder="Tell us about your goals..."></textarea></div>
+          <button type="submit" class="btn-submit">Send Message 🙏</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">🧘 Innercompass Yoga </div>
+          <div class="footer-desc">Guiding individuals towards inner balance through traditional and modern yoga
+            practices. Join our growing community of peaceful warriors.</div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Ishwariya Yoga Center. All rights reserved.</span>
+        <span>Made with 🙏 in Tamil Nadu, India</span>
+      </div>
+  </div><!-- /main-site -->
+
+  <!-- ═══ PAYMENT MODAL ═══ -->
+  <div class="modal-overlay" id="paymentModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-title">Complete Enrollment 🎯</div>
+      <div class="modal-sub" id="modalCourseName">Beginner Yoga · Instant Access</div>
+      <div class="payment-amount">
+        <div>
+          <div class="label">Total Amount</div>
+          <div style="font-size:0.72rem;color:var(--text-light);margin-top:2px">Inclusive of all taxes</div>
+        </div>
+        <div class="amount" id="modalAmount">₹999</div>
+      </div>
+      <div class="form-group" style="margin-bottom:12px"><label>Full Name *</label><input type="text" id="enroll-name"
+          placeholder="Enter your full name"></div>
+      <div class="form-group" style="margin-bottom:12px"><label>Phone Number *</label><input type="tel"
+          id="enroll-phone" placeholder="+91 00000 00000"></div>
+      <div class="form-group" style="margin-bottom:20px"><label>Email Address *</label><input type="email"
+          id="enroll-email" placeholder="your@email.com"></div>
+      <button class="razorpay-btn" onclick="handlePayment()">💳 Confirm & Pay</button>
+      <div class="secure-note">🔒 Secure · Connected to Backend Server on port 3001</div>
+      <div
+        style="margin-top:14px;padding:12px;background:#f0f8f0;border-radius:10px;font-size:0.78rem;color:var(--sage-dark);text-align:center">
+        ✅ Payment பண்ணிய உடனே <strong>Username & Password</strong> automatically create ஆகும்!</div>
+    </div>
+  </div>
+
+  <!-- ═══ CREDENTIALS MODAL ═══ -->
+  <div class="modal-overlay" id="credsModal">
+    <div class="modal" style="max-width:440px">
+      <div style="text-align:center;margin-bottom:20px">
+        <div style="font-size:3rem">🎉</div>
+        <div class="modal-title" style="text-align:center">Enrollment Successful!</div>
+        <div class="modal-sub" style="text-align:center">உங்கள் Unique Username தயாராக உள்ளது! இதை குறித்து வைத்துக்கொள்ளுங்கள் 🙏
+        </div>
+      </div>
+      <div class="creds-box">
+        <div class="cred-row"><span class="cred-label">🔑 Unique Username</span><span class="cred-val"
+            id="show-username">—</span></div>
+        <div class="cred-row"><span class="cred-label">🧾 Txn ID</span><span class="cred-val" id="show-txn"
+            style="font-size:0.78rem">—</span></div>
+      </div>
+      <div class="creds-warning">⚠️ இந்த Username-ஐ screenshot எடுத்து save பண்ணுங்க!</div>
+      <button class="btn-primary" style="width:100%;margin-top:16px;border:none" onclick="closeCredsModal()">✅ Done</button>
+    </div>
+  </div>
+
+
+
+  <!-- ═══ CONTACT POPUP MODAL ═══ -->
+  <div class="modal-overlay" id="contactPopupModal">
+    <div class="login-modal" style="max-width: 400px; text-align: left; padding: 40px 30px;">
+      <button class="modal-close" onclick="closeContactPopup()">✕</button>
+      <div style="text-align: center; margin-bottom: 20px;">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 1.6rem; color: #000; margin-bottom: 6px;">Start Your Journey 🙏</h2>
+        <p style="color: var(--text-mid); font-size: 0.9rem;">Fill this form and we will call you back shortly.</p>
+      </div>
+      
+      <form onsubmit="handleLeadFormSubmit(event)">
+        <div style="margin-bottom: 16px;">
+           <label style="display:block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">Full Name *</label>
+           <input type="text" id="lead-name" class="login-input" placeholder="Your name" style="margin-bottom: 0;" required>
+        </div>
+        <div style="margin-bottom: 16px;">
+           <label style="display:block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">Phone Number *</label>
+           <input type="tel" id="lead-phone" class="login-input" placeholder="+91 00000 00000" style="margin-bottom: 0;" required>
+        </div>
+        <div style="margin-bottom: 24px;">
+           <label style="display:block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">Interested Program</label>
+           <select id="lead-program" class="login-input" style="margin-bottom: 0;">
+              <option>Beginner Yoga</option>
+              <option>Advance Yoga</option>
+              <option>Meditation Program</option>
+              <option>Womens Only Yoga</option>
+              <option>Kids Yoga</option>
+              <option>Personal Coaching</option>
+           </select>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%; border:none; padding: 14px; font-size: 0.95rem;">Request Callback 📞</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ═══ ALL JAVASCRIPT ═══ -->
+  <!-- Razorpay SDK -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  
+  <script type="module" src="index.js"></script>
+</body>
+</html>

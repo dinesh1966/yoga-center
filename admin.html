@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ta">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel — Ishwariya Yoga</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <!-- ══════════════ LOADER ══════════════ -->
+    <div id="loader" style="display:none;">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- ══════════════ LOGIN ══════════════ -->
+    <div id="login-page" style="display:none;">
+        <div class="login-box">
+            <div style="font-size:2.5rem;margin-bottom:16px">🧘</div>
+            <h1>Admin Panel</h1>
+            <p>Ishwariya Yoga Center<br>Administrator Access Only</p>
+            <input type="password" id="admin-pwd" placeholder="Admin Password">
+            <button id="login-btn">🔐 Login as Admin</button>
+            <p style="margin-top:20px;font-size:0.75rem;color:rgba(255,255,255,0.25)">
+                Student Portal: <a href="index.html" style="color:#c9a96e">index.html</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- ══════════════ ADMIN PANEL ══════════════ -->
+    <div id="admin-page" style="display:none;">
+
+        <div class="topbar">
+            <div class="topbar-logo">🧘 Ishwariya Yoga — <span>Admin Dashboard</span></div>
+            <button class="btn-logout" id="logout-btn">🚪 Logout</button>
+        </div>
+
+        <div class="admin-body">
+
+            <!-- STATS -->
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
+                <h3 style="margin:0;">Dashboard Overview</h3>
+                <button id="export-stats-pdf"
+                    style="padding:8px 16px;background:#dc2626;color:white;border:none;border-radius:6px;cursor:pointer;">
+                    📥 Export Stats to PDF
+                </button>
+            </div>
+
+            <div class="stats-row" id="stats-row-container">
+                <div class="stat-card">
+                    <div class="sn" id="total-students">0</div>
+                    <div class="sl">Total Students</div>
+                </div>
+                <div class="stat-card">
+                    <div class="sn" id="total-att">0</div>
+                    <div class="sl">Today's Attendance</div>
+                </div>
+                <div class="stat-card">
+                    <div class="sn" id="total-revenue">₹0</div>
+                    <div class="sl">Total Revenue</div>
+                </div>
+                <div class="stat-card">
+                    <div class="sn" id="total-payments">0</div>
+                    <div class="sl">Successful Payments</div>
+                </div>
+            </div>
+
+            <!-- TABS -->
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="tab-att">✅ Attendance</button>
+                <button class="tab-btn" data-tab="tab-students">👥 Students</button>
+                <button class="tab-btn" data-tab="tab-payments">💳 Payments</button>
+            </div>
+
+            <!-- TAB: ATTENDANCE -->
+            <div id="tab-att" class="tab-content active">
+                <div class="table-card">
+                    <div class="table-header">
+                        <h3>📋 Attendance Records</h3>
+                        <div class="table-actions">
+                            <input type="date" id="filter-date">
+                            <button id="btn-filter-date">🔍 Filter</button>
+                            <button id="btn-show-all-att">📋 All Records</button>
+                            <button id="btn-today-att">📅 Today</button>
+                            <button id="btn-export-att" style="background:#dc2626;color:#fff;">📥 PDF</button>
+                        </div>
+                    </div>
+                    <div style="overflow-x:auto;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Student Name</th>
+                                    <th>Type</th>
+                                    <th>Course</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="att-tbody">
+                                <tr>
+                                    <td colspan="5"
+                                        style="text-align:center;padding:30px;color:rgba(0,0,0,0.3)">
+                                        Loading...
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB: STUDENTS -->
+            <div id="tab-students" class="tab-content">
+                <div class="table-card">
+                    <div class="table-header">
+                        <h3>👥 All Enrolled Students</h3>
+                        <div class="table-actions">
+                            <input type="text" id="search-student" placeholder="Search name, phone..." style="padding:6px; border:1px solid #ccc; border-radius:4px;">
+                            <button id="btn-refresh-students">🔄 Refresh</button>
+                            <button id="btn-export-students"
+                                style="background:#dc2626;color:#fff;">📥 PDF</button>
+                        </div>
+                    </div>
+                    <div style="overflow-x:auto;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Name / Phone</th>
+                                    <th>Type</th>
+                                    <th>Course</th>
+                                    <th>Username</th>
+                                    <th>Plan</th>
+                                    <th>Classes Attended</th>
+                                    <th>Joined</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="students-tbody">
+                                <tr>
+                                    <td colspan="8"
+                                        style="text-align:center;padding:30px;color:rgba(0,0,0,0.3)">
+                                        Loading...
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB: PAYMENTS -->
+            <div id="tab-payments" class="tab-content">
+                <div class="table-card">
+                    <div class="table-header">
+                        <h3>💳 Payment Records</h3>
+                        <div class="table-actions">
+                            <button id="btn-refresh-payments">🔄 Refresh</button>
+                            <button id="btn-export-payments"
+                                style="background:#dc2626;color:#fff;">📥 PDF</button>
+                        </div>
+                    </div>
+                    <div style="overflow-x:auto;">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Student</th>
+                                    <th>Course</th>
+                                    <th>Plan</th>
+                                    <th>Amount</th>
+                                    <th>Transaction ID</th>
+                                </tr>
+                            </thead>
+                            <tbody id="pay-tbody">
+                                <tr>
+                                    <td colspan="6"
+                                        style="text-align:center;padding:30px;color:rgba(0,0,0,0.3)">
+                                        Loading...
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div><!-- /admin-body -->
+    </div><!-- /admin-page -->
+
+    <!-- ══════════════ PROGRESS MODAL ══════════════ -->
+    <div id="progress-modal" class="p-modal" style="display:none;">
+        <div class="p-box">
+            <h2 id="p-student-name">Student Name</h2>
+            <p id="p-count">0 / 10 Levels Completed</p>
+            <div id="progress-grid" class="progress-grid"></div>
+            <button class="btn-p-close" id="btn-close-progress-modal">Close</button>
+        </div>
+    </div>
+
+    <!-- ══════════════ ADMIN COURSE MODAL ══════════════ -->
+    <div id="admin-course-modal" class="ac-modal" style="display:none;">
+        <div class="ac-box">
+            <h3 id="ac-title"
+                style="margin-bottom:16px;font-family:'Playfair Display',serif;">
+                Level Details
+            </h3>
+            <div id="ac-list" style="margin-bottom:20px;"></div>
+            <button class="btn-p-close" style="width:100%;" id="btn-close-course-modal">
+                Back to Levels
+            </button>
+        </div>
+    </div>
+
+    <!-- ══════════════ SINGLE MODULE SCRIPT ══════════════ -->
+    <script type="module" src="admin.js"></script>
+
+</body>
+</html>
